@@ -61,6 +61,8 @@ Three [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skil
 
 ## Install
 
+> **For the latest version, install from GitHub.** The Tweenkit listing in the Claude plugin directory is on an older release (v1.0.0); later updates, such as English and mixed-script text support, ship only from this repository. Install with the commands below to get the latest version and future updates.
+
 **Claude Code** (installs all three):
 
 ```text
